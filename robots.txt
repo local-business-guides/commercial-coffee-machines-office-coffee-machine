@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://local-business-guides.github.io/commercial-coffee-machines-office-coffee-machine/sitemap.xml
